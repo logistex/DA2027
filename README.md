@@ -12,13 +12,19 @@
 | 데이터 분석 맛보기 (붓꽃) | 없음 | [영상](https://youtu.be/OjXut59ucb8) |
 | 위젯 연결 | [위젯연결.ows](1장/위젯연결.ows) | [영상](https://youtu.be/s1r1bNsu5aY) |
 
+## 2장 오렌지 기초와 기초 통계 분석
+
+| 내용 | 실습 파일 | 시연 영상 |
+|---|---|---|
+| 2.2 수강 학생들의 분포를 분석해 보자 (피벗 테이블) | [2.2 수강학생성적.xlsx](2장/2.2%20수강학생성적.xlsx) | 없음 |
+
 ## 실습 파일을 여는 방법
 
 1. 해당하는 장의 표에서 실습 파일의 이름을 누릅니다.
 2. 파일 화면의 오른쪽 위에 있는 내려받기 단추(Download raw file)를 누릅니다.
-3. Orange를 실행하고, File 메뉴의 Open에서 내려받은 파일을 엽니다.
+3. ows 파일은 Orange를 실행하고, File 메뉴의 Open에서 엽니다. 엑셀 파일(xlsx)은 캔버스에 File 위젯을 놓고, 그 위젯에서 불러옵니다.
 
-- 실습 파일은 Orange 3.41.0에서 만들었습니다. [Orange 내려받기](https://orangedatamining.com/download/)
+- ows 파일은 Orange 3.41.0에서 만들었습니다. [Orange 내려받기](https://orangedatamining.com/download/)
 - 붓꽃(Iris) 데이터는 파일을 열 때 인터넷에서 내려받으므로, 처음 열 때는 인터넷에 연결되어 있어야 합니다.
 
 ## 위젯 이름을 붙이는 규칙
