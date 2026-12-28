@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="" description="">
+	<nodes>
+		<node id="0" name="CSV File Import" qualified_name="Orange.widgets.data.owcsvimport.OWCSVFileImport" project_name="Orange3" version="" title="fi음주csv" position="(82.0, 90.0)" />
+		<node id="1" name="Distributions" qualified_name="Orange.widgets.visualize.owdistributions.OWDistributions" project_name="Orange3" version="" title="ds음주by농도" position="(275.0, 35.0)" />
+		<node id="2" name="Distributions" qualified_name="Orange.widgets.visualize.owdistributions.OWDistributions" project_name="Orange3" version="" title="ds음주by농도withKDF" position="(275.0, 155.0)" />
+	</nodes>
+	<links>
+		<link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="1" source_node_id="0" sink_node_id="2" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+	</links>
+	<annotations />
+	<thumbnail />
+	<node_properties>
+		<properties node_id="0" format="literal">{'_session_items': [], '_session_items_v2': [({'type': 'VarPath', 'name': 'basedir', 'relpath': '3.1. 경찰청_음주운전 적발 기록 현황_20220731_정제.csv'}, {'encoding': 'euc_kr', 'delimiter': ',', 'quotechar': '"', 'doublequote': True, 'skipinitialspace': True, 'quoting': 0, 'columntypes': [{'start': 0, 'stop': 6, 'value': 'Auto'}], 'rowspec': [{'start': 0, 'stop': 1, 'value': 'Header'}], 'decimal_separator': '.', 'group_separator': ''})], 'compatibility_mode': False, 'controlAreaVisible': True, 'dialog_state': {'directory': '', 'filter': 'Text - comma separated (*.csv, *)'}, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x01\xeb\xff\xff\xfeH\x00\x00\x032\xff\xff\xff\xc3\x00\x00\x02+\xff\xff\xfc9\x00\x00\x03r\xff\xff\xfd\x94\x00\x00\x00\x01\x02\x00\x00\x00\x0f\x00\x00\x00\x01\xeb\xff\xff\xfeh\x00\x00\x032\xff\xff\xff\xc3', '__version__': 3}</properties>
+		<properties node_id="1" format="pickle">gASVXwIAAAAAAAB9lCiMCmF1dG9fYXBwbHmUiIwSY29udHJvbEFyZWFWaXNpYmxllIiMEGN1bXVs
+YXRpdmVfZGlzdHKUiYwTZml0dGVkX2Rpc3RyaWJ1dGlvbpRLAIwJaGlkZV9iYXJzlImMDWtkZV9z
+bW9vdGhpbmeUSwqME3NhdmVkV2lkZ2V0R2VvbWV0cnmUQ0IB2dDLAAMAAAAAAVX///wGAAAFov//
+/ksAAAFV///8JgAABaL///5LAAAAAQAAAAAPAAAAAVX///wmAAAFov///kuUjAtzaG93X2xlZ2Vu
+ZJSIjApzaG93X3Byb2JzlImMDHNvcnRfYnlfZnJlcZSJjA9zdGFja2VkX2NvbHVtbnOUiIwPdmlz
+dWFsX3NldHRpbmdzlH2UjAtfX3ZlcnNpb25fX5RLAowQY29udGV4dF9zZXR0aW5nc5RdlIwVb3Jh
+bmdld2lkZ2V0LnNldHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UKIwGdmFsdWVzlH2UKIwEY3ZhcpSM
+BuyEseuzhJRLZYaUjA5udW1iZXJfb2ZfYmluc5RLAUr+////hpSMDXNlbGVjdGVkX2JhcnOUj5RK
+/v///4aUjAN2YXKUjAzslYzsvZzrho3rj4SUS2aGlGgPSwJ1jAphdHRyaWJ1dGVzlH2UKIwG7ISx
+67OElEsBjAzsoIHrsJztmp/siJiUSwGMBuuCmOydtJRLAowM7JWM7L2c64aN64+ElEsCjAzsuKHs
+oJXsnbzsi5yUSwR1jAVtZXRhc5R9lIwP6rSA7ZWg6rK97LCw7ISclEsDc3ViYXUu
+</properties>
+		<properties node_id="2" format="pickle">gASVXwIAAAAAAAB9lCiMCmF1dG9fYXBwbHmUiIwSY29udHJvbEFyZWFWaXNpYmxllIiMEGN1bXVs
+YXRpdmVfZGlzdHKUiYwTZml0dGVkX2Rpc3RyaWJ1dGlvbpRLB4wJaGlkZV9iYXJzlImMDWtkZV9z
+bW9vdGhpbmeUSwqME3NhdmVkV2lkZ2V0R2VvbWV0cnmUQ0IB2dDLAAMAAAAAAVX///neAAAFn///
+/AMAAAFV///5/gAABZ////wDAAAAAQAAAAAPAAAAAVX///n+AAAFn////AOUjAtzaG93X2xlZ2Vu
+ZJSIjApzaG93X3Byb2JzlImMDHNvcnRfYnlfZnJlcZSJjA9zdGFja2VkX2NvbHVtbnOUiIwPdmlz
+dWFsX3NldHRpbmdzlH2UjAtfX3ZlcnNpb25fX5RLAowQY29udGV4dF9zZXR0aW5nc5RdlIwVb3Jh
+bmdld2lkZ2V0LnNldHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UKIwGdmFsdWVzlH2UKIwEY3ZhcpSM
+BuyEseuzhJRLZYaUjA5udW1iZXJfb2ZfYmluc5RLAUr+////hpSMDXNlbGVjdGVkX2JhcnOUj5RK
+/v///4aUjAN2YXKUjAzslYzsvZzrho3rj4SUS2aGlGgPSwJ1jAphdHRyaWJ1dGVzlH2UKIwG7ISx
+67OElEsBjAzsoIHrsJztmp/siJiUSwGMBuuCmOydtJRLAowM7JWM7L2c64aN64+ElEsCjAzsuKHs
+oJXsnbzsi5yUSwR1jAVtZXRhc5R9lIwP6rSA7ZWg6rK97LCw7ISclEsDc3ViYXUu
+</properties>
+	</node_properties>
+	<session_state>
+		<window_groups />
+	</session_state>
+</scheme>
