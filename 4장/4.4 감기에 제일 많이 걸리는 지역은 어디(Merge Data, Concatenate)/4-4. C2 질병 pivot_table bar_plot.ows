@@ -37,10 +37,10 @@
   - 지역명을 Text 형에서 Category 형으로 수정(Pivot Table의 Rows(지역별 평균 계산) 및 Bar Plot의 Group by(지역별 막대)에 쓰기 위하여) 
   - 질병에 대한 표시 값을 간략하게 수정(예: 진료정보_감기_시도 -&gt; 감기)
   - 수정 후 Apply 버튼을 눌러야 함
-- Fomula(fml년월): New Categorical -&gt; 년월 -&gt; 날짜[:5] + 날짜[5:7].strip(".").zfill(2) -&gt; Send (날짜를 '2014.01' 형식으로 변환)
+- Formula(fml년월): New Categorical -&gt; 년월 -&gt; 날짜[:5] + 날짜[5:7].strip(".").zfill(2) -&gt; Send (날짜를 '2014.01' 형식으로 변환)
 - Select Rows(srNot전국): Add Condition(지역명 is not 전국)
 - Pivot Table(pt년월_질병_평균발생건수):  (Rows: 년월, Colums: 질병, Values: 발생건수(건), Aggregation: Mean)
-- Fomula(fml년_월): New Categorical -&gt; 년 := 년월[:4], New Categorical -&gt; 월 := 년월[5:7] -&gt; Send (날짜를 년 및 월로 분리) 
+- Formula(fml년_월): New Categorical -&gt; 년 := 년월[:4], New Categorical -&gt; 월 := 년월[5:7] -&gt; Send (날짜를 년 및 월로 분리) 
 - Bar Plot(bp감기): (Values: 감기, Group by: 년, Annotations: 월, Color: 년)
 - 질병은 주기성이 매우 강함(감기/천식은 겨울에, 눈병/피부염은 여름에 많음)
 
@@ -191,40 +191,35 @@ V2lkZ2V0R2VvbWV0cnmUQ0IB2dDLAAMAAAAABTf///0xAAAIQf///nUAAAU3///9UQAACEH///51
 AAAAAQAAAAAPAAAABTf///1RAAAIQf///nWUjAtfX3ZlcnNpb25fX5RLBIwQY29udGV4dF9zZXR0
 aW5nc5RdlHUu
 </properties>
-		<properties node_id="12" format="pickle">gASVSQQAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZl
+		<properties node_id="12" format="pickle">gASVqAMAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZl
 ZFdpZGdldEdlb21ldHJ5lENCAdnQywADAAAAAAAh///+eQAACEL////PAAAAIf///pkAAAhC////
 zwAAAAEAAAAADwAAAAAh///+mQAACEL////PlIwJc2VsZWN0aW9ulE6MC3Nob3dfbGVnZW5klImM
 D3Zpc3VhbF9zZXR0aW5nc5R9lIwFZ3JhcGiUfZSMC19fdmVyc2lvbl9flEsBjBBjb250ZXh0X3Nl
 dHRpbmdzlF2UKIwVb3Jhbmdld2lkZ2V0LnNldHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UKIwGdmFs
 dWVzlH2UKIwJYW5ub3RfdmFylIwD7JuUlEtlhpSMCWNvbG9yX3ZhcpSMA+uFhJRLZYaUjAlncm91
-cF92YXKUaBlLZYaUjAxzZWxlY3RlZF92YXKUjBLhhI7hhaXhhqvhhInhhbXhhqiUS2aGlGgJfZRo
-C0sBdYwKYXR0cmlidXRlc5R9lCiMBuuFhOyblJRLAYwJQWdncmVnYXRllEsBjAnqsJDhhIDhhbWU
-SwKMEuGEguGFruGGq+GEh+GFp+GGvJRLAowS4YSO4YWl4Yar4YSJ4YW14YaolEsCjBXhhJHhhbXh
-hIfhha7hhIvhhafhhreUSwKMA+uFhJRLAYwD7JuUlEsBdYwFbWV0YXOUfZR1YmgQKYGUfZQoaBN9
-lCiMCWFubm90X3ZhcpROSv7///+GlIwJY29sb3JfdmFylE5K/v///4aUjAlncm91cF92YXKUTkr+
-////hpSMDHNlbGVjdGVkX3ZhcpRoJktmhpSMBWdyYXBolH2UaAtLAXVoIX2UKIwG64WE7JuUlEsB
-aCRLAYwJ6rCQ4YSA4YW1lEsCjBLhhILhha7hhqvhhIfhhafhhryUSwKMEuGEjuGFpeGGq+GEieGF
-teGGqJRLAowV4YSR4YW14YSH4YWu4YSL4YWn4Ya3lEsCdWgrfZR1YmgQKYGUfZQoaBN9lChoME5K
-/v///4aUaDJOSv7///+GlGg0Tkr+////hpRoNowS4YSC4YWu4Yar4YSH4YWn4Ya8lEtmhpRoOH2U
-aAtLAXVoIX2UKIwG64WE7JuUlEsBaCRLAYwS4YSC4YWu4Yar4YSH4YWn4Ya8lEsCdWgrfZR1YmgQ
-KYGUfZQoaBN9lChoME5K/v///4aUaDJOSv7///+GlGg0Tkr+////hpRoNowP4YSA4YWh4Ya34YSA
-4YW1lEtmhpRoOH2UaAtLAXVoIX2UKIwG64WE7JuUlEsBaCRLAYwP4YSA4YWh4Ya34YSA4YW1lEsC
-jBLhhILhha7hhqvhhIfhhafhhryUSwKMEuGEjuGFpeGGq+GEieGFteGGqJRLAowV4YSR4YW14YSH
-4YWu4YSL4YWn4Ya3lEsCdWgrfZR1YmV1Lg==
+cF92YXKUaBlLZYaUjAxzZWxlY3RlZF92YXKUjAbsspzsi52US2aGlGgJfZRoC0sBdYwKYXR0cmli
+dXRlc5R9lCiMBuuFhOyblJRLAYwJQWdncmVnYXRllEsBjAbqsJDquLCUSwKMBuuIiOuzkZRLAowG
+7LKc7IudlEsCjAntlLzrtoDsl7yUSwKMA+uFhJRLAYwD7JuUlEsBdYwFbWV0YXOUfZR1YmgQKYGU
+fZQoaBN9lCiMCWFubm90X3ZhcpROSv7///+GlIwJY29sb3JfdmFylE5K/v///4aUjAlncm91cF92
+YXKUTkr+////hpSMDHNlbGVjdGVkX3ZhcpSMBuuIiOuzkZRLZoaUjAVncmFwaJR9lGgLSwF1aCF9
+lCiMBuuFhOyblJRLAWgkSwGMBuqwkOq4sJRLAowG64iI67ORlEsCjAbsspzsi52USwKMCe2UvOu2
+gOyXvJRLAnVoK32UdWJoECmBlH2UKGgTfZQoaDBOSv7///+GlGgyTkr+////hpRoNE5K/v///4aU
+aDaMBuuIiOuzkZRLZoaUaDl9lGgLSwF1aCF9lCiMBuuFhOyblJRLAWgkSwGMBuuIiOuzkZRLAnVo
+K32UdWJoECmBlH2UKGgTfZQoaDBOSv7///+GlGgyTkr+////hpRoNE5K/v///4aUaDaMBuqwkOq4
+sJRLZoaUaDl9lGgLSwF1aCF9lCiMBuuFhOyblJRLAWgkSwGMBuqwkOq4sJRLAowG64iI67ORlEsC
+jAbsspzsi52USwKMCe2UvOu2gOyXvJRLAnVoK32UdWJldS4=
 </properties>
-		<properties node_id="13" format="pickle">gASVowIAAAAAAAB9lCiMFF9kb21haW5fY2hhbmdlX2hpbnRzlH2UKIwGU3RyaW5nlIwJ7KeA7Jet
-66qFlCmGlIaUXZSMDUFzQ2F0ZWdvcmljYWyUKYaUYYwLQ2F0ZWdvcmljYWyUjAbsp4jrs5GUKIw7
-4YSM4YW14Yar4YSF4YWt4YSM4YWl4Ya84YSH4YWpX+GEgOGFoeGGt+GEgOGFtV/hhInhhbXhhIPh
-hamUjD7hhIzhhbXhhqvhhIXhha3hhIzhhaXhhrzhhIfhhalf4YSC4YWu4Yar4YSH4YWn4Ya8X+GE
-ieGFteGEg+GFqZSMPuGEjOGFteGGq+GEheGFreGEjOGFpeGGvOGEh+GFqV/hhI7hhaXhhqvhhInh
-hbXhhqhf4YSJ4YW14YSD4YWplIxB4YSM4YW14Yar4YSF4YWt4YSM4YWl4Ya84YSH4YWpX+GEkeGF
-teGEh+GFruGEi+GFp+GGt1/hhInhhbXhhIPhhamUdJQph5SGlF2UjBFDYXRlZ29yaWVzTWFwcGlu
-Z5RdlChoDIwJ6rCQ4YSA4YW1lIaUaA2MEuGEguGFruGGq+GEh+GFp+GGvJSGlGgOjBLhhI7hhaXh
-hqvhhInhhbXhhqiUhpRoD4wV4YSR4YW14YSH4YWu4YSL4YWn4Ya3lIaUZYWUhpRhdYwWX21lcmdl
-X2RpYWxvZ19zZXR0aW5nc5R9lIwSY29udHJvbEFyZWFWaXNpYmxllIiMEW91dHB1dF90YWJsZV9u
-YW1llIwAlIwTc2F2ZWRXaWRnZXRHZW9tZXRyeZRDQgHZ0MsAAwAAAAAAIP//+iIAAAJd///7+QAA
-ACD///pCAAACXf//+/kAAAABAAAAAA8AAAAAIP//+kIAAAJd///7+ZSMC19fdmVyc2lvbl9flEsF
-dS4=
+		<properties node_id="13" format="pickle">gASVXgIAAAAAAAB9lCiMFF9kb21haW5fY2hhbmdlX2hpbnRzlH2UKIwGU3RyaW5nlIwJ7KeA7Jet
+66qFlCmGlIaUXZSMDUFzQ2F0ZWdvcmljYWyUKYaUYYwLQ2F0ZWdvcmljYWyUjAbsp4jrs5GUKIwa
+7KeE66OM7KCV67O0X+qwkOq4sF/si5zrj4SUjBrsp4Tro4zsoJXrs7Rf64iI67ORX+yLnOuPhJSM
+GuynhOujjOygleuztF/sspzsi51f7Iuc64+ElIwd7KeE66OM7KCV67O0X+2UvOu2gOyXvF/si5zr
+j4SUdJQph5SGlF2UjBFDYXRlZ29yaWVzTWFwcGluZ5RdlCiMGuynhOujjOygleuztF/qsJDquLBf
+7Iuc64+ElIwG6rCQ6riwlIaUjBrsp4Tro4zsoJXrs7Rf64iI67ORX+yLnOuPhJSMBuuIiOuzkZSG
+lIwa7KeE66OM7KCV67O0X+yynOyLnV/si5zrj4SUjAbsspzsi52UhpSMHeynhOujjOygleuztF/t
+lLzrtoDsl7xf7Iuc64+ElIwJ7ZS867aA7Je8lIaUZYWUhpRhdYwWX21lcmdlX2RpYWxvZ19zZXR0
+aW5nc5R9lIwSY29udHJvbEFyZWFWaXNpYmxllIiMEW91dHB1dF90YWJsZV9uYW1llIwAlIwTc2F2
+ZWRXaWRnZXRHZW9tZXRyeZRDQgHZ0MsAAwAAAAAAIP//+iIAAAJd///7+QAAACD///pCAAACXf//
++/kAAAABAAAAAA8AAAAAIP//+kIAAAJd///7+ZSMC19fdmVyc2lvbl9flEsFdS4=
 </properties>
 	</node_properties>
 	<session_state>
