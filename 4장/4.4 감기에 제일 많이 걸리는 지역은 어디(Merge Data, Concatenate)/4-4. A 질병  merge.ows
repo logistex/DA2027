@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="" description="">
+	<nodes>
+		<node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="fl진료정보감기_시도" position="(-814.0, 35.0)" />
+		<node id="1" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="fl시도_지역코드" position="(-813.0, 134.0)" />
+		<node id="2" name="Merge Data" qualified_name="Orange.widgets.data.owmergedata.OWMergeData" project_name="Orange3" version="" title="Merge Data" position="(-619.0, 44.0)" />
+		<node id="3" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="dt감기_시도코드" position="(-477.0, 44.0)" />
+	</nodes>
+	<links>
+		<link id="0" source_node_id="0" sink_node_id="2" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="1" source_node_id="1" sink_node_id="2" source_channel="Data" sink_channel="Extra Data" enabled="true" source_channel_id="data" sink_channel_id="extra_data" />
+		<link id="2" source_node_id="2" sink_node_id="3" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+	</links>
+	<annotations>
+		<text id="0" type="text/plain" rect="(-877.0, 371.0, 1107.0, 111.0)" font-family=".AppleSystemUIFont" font-size="16">- 데이터 파일: csv 형식(CSV UTF-8(쉼표로 분리)
+  - 데이터에는 지역코드만 있고, 지역 이름은 지역코드 파일에 저장되었음(Merge 위젯으로 수평 병합)            -&gt; 병합 대상 데이터에 공통인 변수가 필요함
+  - 지역: 시군구 및 시도가 별도 파일로 분리되었음                                    (Concatenate 위젯으로 수직 병합) -&gt; 병합 대상 데이터에 동등한 열 구조가 필요함
+  - 질병 4종(감기, 눈병, 천식, 피부염)이 개별 파일로 분리되었음 
+</text>
+	</annotations>
+	<thumbnail />
+	<node_properties>
+		<properties node_id="0" format="pickle">gASVqwMAAAAAAAB9lCiMC2FjdGl2ZV9wYXRolIweb3Jhbmdld2lkZ2V0LnV0aWxzLmZpbGVkaWFs
+b2dzlIwKUmVjZW50UGF0aJSTlCmBlH2UKIwHYWJzcGF0aJSM3S9Vc2Vycy9sb2dpc3RleC9MaWJy
+YXJ5L0Nsb3VkU3RvcmFnZS9TeW5vbG9neURyaXZlLWdEcml2ZS/sl7Drj4QveXIyNy9EQS8wX215
+X2xlY3R1cmUvNOyepSDrjbDsnbTthLAg7KCE7LKY66asLzQuNCDqsJDquLDsl5Ag7KCc7J28IOun
+juydtCDqsbjrpqzripQg7KeA7Jet7J2AIOyWtOuUlChNZXJnZSBEYXRhLCBDb25jYXRlbmF0ZSkv
+7KeE66OM7KCV67O0X+qwkOq4sF/si5zrj4QuY3N2lIwGcHJlZml4lIwHYmFzZWRpcpSMB3JlbHBh
+dGiUjB7sp4Tro4zsoJXrs7Rf6rCQ6riwX+yLnOuPhC5jc3aUjAV0aXRsZZSMAJSMBXNoZWV0lGgO
+jAtmaWxlX2Zvcm1hdJROdWKMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjAtyZWNlbnRfdXJsc5RdlIwT
+c2F2ZWRXaWRnZXRHZW9tZXRyeZRDQgHZ0MsAAwAAAAABT///+fIAAAKm///8ggAAAU////oSAAAC
+pv///IIAAAABAAAAAA8AAAABT///+hIAAAKm///8gpSMC3NoZWV0X25hbWVzlH2UjAZzb3VyY2WU
+SwCMA3VybJRoDowNZG9tYWluX2VkaXRvcpR9lIwLX192ZXJzaW9uX1+USwKMEGNvbnRleHRfc2V0
+dGluZ3OUXZSMFW9yYW5nZXdpZGdldC5zZXR0aW5nc5SMB0NvbnRleHSUk5QpgZR9lCiMBnZhbHVl
+c5R9lCiMCXZhcmlhYmxlc5RdlGgafZRoJl2UKF2UKIwS7Iuc64+E7KeA7Jet7L2U65OclIwUT3Jh
+bmdlLmRhdGEudmFyaWFibGWUjBJDb250aW51b3VzVmFyaWFibGWUk5RLAGgOiGVdlCiMEeuwnOyD
+neqxtOyImCjqsbQplGguSwBoDohlXZQojAbrgqDsp5yUaCyMDlN0cmluZ1ZhcmlhYmxllJOUSwJo
+DollZXNoHEsCdYwKYXR0cmlidXRlc5RoK0sChpRoMEsChpSGlIwFbWV0YXOUaDJLA4aUhZSMCmNs
+YXNzX3ZhcnOUKYwSbW9kaWZpZWRfdmFyaWFibGVzlF2UdWJhdS4=
+</properties>
+		<properties node_id="1" format="pickle">gASVLAQAAAAAAAB9lCiMC2FjdGl2ZV9wYXRolIweb3Jhbmdld2lkZ2V0LnV0aWxzLmZpbGVkaWFs
+b2dzlIwKUmVjZW50UGF0aJSTlCmBlH2UKIwHYWJzcGF0aJSM1i9Vc2Vycy9sb2dpc3RleC9MaWJy
+YXJ5L0Nsb3VkU3RvcmFnZS9TeW5vbG9neURyaXZlLWdEcml2ZS/sl7Drj4QveXIyNy9EQS8wX215
+X2xlY3R1cmUvNOyepSDrjbDsnbTthLAg7KCE7LKY66asLzQuNCDqsJDquLDsl5Ag7KCc7J28IOun
+juydtCDqsbjrpqzripQg7KeA7Jet7J2AIOyWtOuUlChNZXJnZSBEYXRhLCBDb25jYXRlbmF0ZSkv
+7Iuc64+EIOyngOyXrey9lOuTnC5jc3aUjAZwcmVmaXiUjAdiYXNlZGlylIwHcmVscGF0aJSMF+yL
+nOuPhCDsp4Dsl63svZTrk5wuY3N2lIwFdGl0bGWUjACUjAVzaGVldJRoDowLZmlsZV9mb3JtYXSU
+TnVijBJjb250cm9sQXJlYVZpc2libGWUiIwLcmVjZW50X3VybHOUXZSME3NhdmVkV2lkZ2V0R2Vv
+bWV0cnmUQ0IB2dDLAAMAAAAAAU////yEAAACpv///xUAAAFP///8pAAAAqb///8VAAAAAQAAAAAP
+AAAAAU////ykAAACpv///xWUjAtzaGVldF9uYW1lc5R9lIwGc291cmNllEsAjAN1cmyUaA6MDWRv
+bWFpbl9lZGl0b3KUfZSMC19fdmVyc2lvbl9flEsCjBBjb250ZXh0X3NldHRpbmdzlF2UKIwVb3Jh
+bmdld2lkZ2V0LnNldHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UKIwGdmFsdWVzlH2UKIwJdmFyaWFi
+bGVzlF2UaBp9lGgmXZQoXZQojBPsi5zrj4Qg7KeA7Jet7L2U65OclIwUT3JhbmdlLmRhdGEudmFy
+aWFibGWUjBJDb250aW51b3VzVmFyaWFibGWUk5RLAGgOiGVdlCiMCeyngOyXreuqhZRoLIwOU3Ry
+aW5nVmFyaWFibGWUk5RLAmgOiWVlc2gcSwJ1jAphdHRyaWJ1dGVzlGgrSwKGlIWUjAVtZXRhc5Ro
+MEsDhpSFlIwKY2xhc3NfdmFyc5QpjBJtb2RpZmllZF92YXJpYWJsZXOUXZR1YmghKYGUfZQoaCR9
+lCiMCXZhcmlhYmxlc5RdlIwNZG9tYWluX2VkaXRvcpR9lGg/XZQoXZQojBLsi5zrj4Tsp4Dsl63s
+vZTrk5yUaC5LAGgOiGVdlCiMEeuwnOyDneqxtOyImCjqsbQplGguSwBoDohlXZQojAbrgqDsp5yU
+aDJLAmgOiWVlc2gcSwJ1aDNoRUsChpRoR0sChpSGlGg2aElLA4aUhZRoOSloOl2UdWJldS4=
+</properties>
+		<properties node_id="2" format="pickle">gASVugEAAAAAAAB9lCiMCmF1dG9fYXBwbHmUiIwSY29udHJvbEFyZWFWaXNpYmxllIiMB21lcmdp
+bmeUSwCME3NhdmVkV2lkZ2V0R2VvbWV0cnmUQ0IB2dDLAAMAAAAABb3///ueAAAHZP///MoAAAH7
+///8YQAAA6L///1tAAAAAQIAAAAPAAAABb3///u+AAAHZP///MqUjAtfX3ZlcnNpb25fX5RLAowQ
+Y29udGV4dF9zZXR0aW5nc5RdlIwVb3Jhbmdld2lkZ2V0LnNldHRpbmdzlIwHQ29udGV4dJSTlCmB
+lH2UKIwGdmFsdWVzlH2UKIwKYXR0cl9wYWlyc5RdlF2UKIwS7Iuc64+E7KeA7Jet7L2U65OclEtm
+hpSME+yLnOuPhCDsp4Dsl63svZTrk5yUS2aGlGVhaAZLAnWMCnZhcmlhYmxlczGUfZQojBLsi5zr
+j4Tsp4Dsl63svZTrk5yUS2aMEeuwnOyDneqxtOyImCjqsbQplEtmjAbrgqDsp5yUS2d1jAp2YXJp
+YWJsZXMylH2UKIwT7Iuc64+EIOyngOyXrey9lOuTnJRLZowJ7KeA7Jet66qFlEtndXViYXUu
+</properties>
+		<properties node_id="3" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': True, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02\xaa\xff\xff\xf9\xf6\x00\x00\x07\x8f\xff\xff\xfd\x01\x00\x00\x02\xaa\xff\xff\xfa\x16\x00\x00\x07\x8f\xff\xff\xfd\x01\x00\x00\x00\x01\x00\x00\x00\x00\x0f\x00\x00\x00\x02\xaa\xff\xff\xfa\x16\x00\x00\x07\x8f\xff\xff\xfd\x01', 'select_rows': False, 'show_attribute_labels': True, 'show_distributions': True, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
+	</node_properties>
+	<session_state>
+		<window_groups>
+			<group name="Window Group 1" default="false">
+				<window_state node_id="1">AAAAAQADAAAAQgHZ0MsAAwAAAAABT////IQAAAKm////FQAAAU////ykAAACpv///xUAAAABAAAA
+AA8AAAABT////KQAAAKm////FQ==
+</window_state>
+				<window_state node_id="0">AAAAAQADAAAAQgHZ0MsAAwAAAAABT///+fIAAAKm///8ggAAAU////oSAAACpv///IIAAAABAAAA
+AA8AAAABT///+hIAAAKm///8gg==
+</window_state>
+				<window_state node_id="3">AAAAAQADAAAAQgHZ0MsAAwAAAAACqv//+fYAAAeP///9AQAAAqr///oWAAAHj////QEAAAABAAAA
+AA8AAAACqv//+hYAAAeP///9AQ==
+</window_state>
+				<window_state node_id="2">AAAAAQADAAAAQgHZ0MsAAwAAAAAFvf//+54AAAdk///8ygAAAfv///xhAAADov///W0AAAABAgAA
+AA8AAAAFvf//+74AAAdk///8yg==
+</window_state>
+			</group>
+		</window_groups>
+	</session_state>
+</scheme>

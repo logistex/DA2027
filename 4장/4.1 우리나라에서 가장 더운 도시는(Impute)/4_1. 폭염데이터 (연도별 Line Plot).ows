@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="" description="">
+	<nodes>
+		<node id="0" name="CSV File Import" qualified_name="Orange.widgets.data.owcsvimport.OWCSVFileImport" project_name="Orange3" version="" title="CSV폭염_연도(도시)" position="(57.0, 139.0)" />
+		<node id="1" name="Impute" qualified_name="Orange.widgets.data.owimpute.OWImpute" project_name="Orange3" version="" title="mpt결측치대체" position="(171.0, 147.0)" />
+		<node id="2" name="Melt" qualified_name="Orange.widgets.data.owmelt.OWMelt" project_name="Orange3" version="" title="mlt폭염_연도_도시" position="(281.0, 146.0)" />
+		<node id="3" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="dt폭염_연도_도시" position="(390.0, 146.0)" />
+		<node id="4" name="Pivot Table" qualified_name="Orange.widgets.data.owpivot.OWPivot" project_name="Orange3" version="" title="pvt도시(전국)_연도" position="(711.0, 135.0)" />
+		<node id="5" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="dt폭염_연도(도시)" position="(170.0, 47.0)" />
+		<node id="6" name="Select Rows" qualified_name="Orange.widgets.data.owselectrows.OWSelectRows" project_name="Orange3" version="" title="sr도시" position="(548.0, 242.0)" />
+		<node id="7" name="Pivot Table" qualified_name="Orange.widgets.data.owpivot.OWPivot" project_name="Orange3" version="" title="pvt도시_연도" position="(713.0, 241.0)" />
+		<node id="8" name="Line Plot" qualified_name="Orange.widgets.visualize.owlineplot.OWLinePlot" project_name="Orange3" version="" title="lplt연도" position="(897.0, 240.0)" />
+		<node id="9" name="Line Plot" qualified_name="Orange.widgets.visualize.owlineplot.OWLinePlot" project_name="Orange3" version="" title="Line Plot" position="(894.0, 134.0)" />
+	</nodes>
+	<links>
+		<link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="1" source_node_id="1" sink_node_id="2" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="2" source_node_id="2" sink_node_id="3" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="3" source_node_id="3" sink_node_id="4" source_channel="Selected Data" sink_channel="Data" enabled="true" source_channel_id="selected_data" sink_channel_id="data" />
+		<link id="4" source_node_id="0" sink_node_id="5" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="5" source_node_id="3" sink_node_id="6" source_channel="Selected Data" sink_channel="Data" enabled="true" source_channel_id="selected_data" sink_channel_id="data" />
+		<link id="6" source_node_id="6" sink_node_id="7" source_channel="Matching Data" sink_channel="Data" enabled="true" source_channel_id="matching_data" sink_channel_id="data" />
+		<link id="7" source_node_id="7" sink_node_id="8" source_channel="Pivot Table" sink_channel="Data" enabled="true" source_channel_id="pivot_table" sink_channel_id="data" />
+		<link id="8" source_node_id="4" sink_node_id="9" source_channel="Pivot Table" sink_channel="Data" enabled="true" source_channel_id="pivot_table" sink_channel_id="data" />
+	</links>
+	<annotations>
+		<text id="0" type="text/plain" rect="(25.0, 315.0, 958.0, 111.0)" font-family=".AppleSystemUIFont" font-size="16">- 폭염일수의 연도별 도시별 추세 확인 
+
+- CSV File Import 위젯에서 연도별 변수를 수치형에서 범주형으로 변경
+- Impute 위젯으로 결측치 대체
+- Melt 위젯으로 long 데이터 형식으로 전환 (Melt 적용 전 dt폭염_연도(도시), Melt 적용 후 dt폭염_연도_도시)
+- pvt도시(전국)_연도에는 전국평균 행이 포함된 피벗 테이블
+- sr도시 위젯으로 전국평균 행을 제거
+- pvt도시_연도에는 전국평균 행이 제거된 피벗 테이블
+- lplt연도 위젯으로 연도별 꺽은선 차트 표시
+</text>
+	</annotations>
+	<thumbnail />
+	<node_properties>
+		<properties node_id="0" format="literal">{'_session_items': [], '_session_items_v2': [({'type': 'VarPath', 'name': 'basedir', 'relpath': '4_1_행정안전부_폭염 발생현황_12_31_2016.csv'}, {'encoding': 'utf-8', 'delimiter': ',', 'quotechar': '"', 'doublequote': True, 'skipinitialspace': True, 'quoting': 0, 'columntypes': [{'start': 0, 'stop': 1, 'value': 'Categorical'}, {'start': 1, 'stop': 8, 'value': 'Auto'}], 'rowspec': [{'start': 0, 'stop': 1, 'value': 'Header'}], 'decimal_separator': '.', 'group_separator': ''})], 'compatibility_mode': False, 'controlAreaVisible': True, 'dialog_state': {'directory': '/Users/logistex/Library/CloudStorage/SynologyDrive-gDrive', 'filter': 'Text - comma separated (*.csv, *)'}, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02+\xff\xff\xfc\x19\x00\x00\x03r\xff\xff\xfd\x94\x00\x00\x02+\xff\xff\xfc9\x00\x00\x03r\xff\xff\xfd\x94\x00\x00\x00\x01\x02\x00\x00\x00\x0f\x00\x00\x00\x02+\xff\xff\xfc9\x00\x00\x03r\xff\xff\xfd\x94', '__version__': 3}</properties>
+		<properties node_id="1" format="pickle">gASVrAIAAAAAAAB9lCiMFV9kZWZhdWx0X21ldGhvZF9pbmRleJRLAowKYXV0b2NvbW1pdJSIjBJj
+b250cm9sQXJlYVZpc2libGWUiIwVZGVmYXVsdF9udW1lcmljX3ZhbHVllEcAAAAAAAAAAIwMZGVm
+YXVsdF90aW1llEsAjBNzYXZlZFdpZGdldEdlb21ldHJ5lENCAdnQywADAAAAAAAmAAAAIQAAAqAA
+AAIhAAAAJgAAAEEAAAKgAAACIQAAAAACAAAABb4AAAAmAAAAQQAAAqAAAAIhlIwLX192ZXJzaW9u
+X1+USwGMEGNvbnRleHRfc2V0dGluZ3OUXZQojBVvcmFuZ2V3aWRnZXQuc2V0dGluZ3OUjAdDb250
+ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojBpfdmFyaWFibGVfaW1wdXRhdGlvbl9zdGF0ZZR9lEr8
+////hpRoCEsBdYwKYXR0cmlidXRlc5R9lCiMCeyXsOuPhOuzhJRLAYwL7ISc7Jq4KOydvCmUSwKM
+C+qwleumiSjsnbwplEsCjAvrjIDsoIQo7J28KZRLAowL64yA6rWsKOydvCmUSwKMC+q0keyjvCjs
+nbwplEsCjAvrtoDsgrAo7J28KZRLAowU7KCE6rWt7J287Y+J6regKOydvCmUSwJ1jAVtZXRhc5R9
+lHViaA0pgZR9lChoEH2UKGgSfZRK/P///4aUaAhLAXVoFX2UKIwJ7Jew64+E67OElEsCjAvshJzs
+mrgo7J28KZRLAowL6rCV66aJKOydvCmUSwKMC+uMgOyghCjsnbwplEsCjAvrjIDqtawo7J28KZRL
+AowL6rSR7KO8KOydvCmUSwKMC+u2gOyCsCjsnbwplEsCjBTsoITqta3snbztj4nqt6Ao7J28KZRL
+AnVoH32UdWJldS4=
+</properties>
+		<properties node_id="2" format="pickle">gASVTQEAAAAAAAB9lCiMCmF1dG9fYXBwbHmUiIwSY29udHJvbEFyZWFWaXNpYmxllIiMDWV4Y2x1
+ZGVfemVyb3OUiYwNaXRlbV92YXJfbmFtZZSMBuuPhOyLnJSMDG9ubHlfbnVtZXJpY5SJjBNzYXZl
+ZFdpZGdldEdlb21ldHJ5lE6MDnZhbHVlX3Zhcl9uYW1llIwM7Y+t7Je87J287IiYlIwLX192ZXJz
+aW9uX1+USwGMEGNvbnRleHRfc2V0dGluZ3OUXZQojBVvcmFuZ2V3aWRnZXQuc2V0dGluZ3OUjAdD
+b250ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojAVpZHZhcpSMCeyXsOuPhOuzhJRoCksBdYwNcG90
+ZW50aWFsX2lkc5SPlCiMCeyXsOuPhOuzhJSQdWJoDymBlH2UKGgSfZQoaBROaApLAXVoFo+UdWJl
+dS4=
+</properties>
+		<properties node_id="3" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': True, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02\xd5\xff\xff\xfd$\x00\x00\x05\xb6\xff\xff\xfec\x00\x00\x02\xd5\xff\xff\xfdD\x00\x00\x05\xb6\xff\xff\xfec\x00\x00\x00\x01\x00\x00\x00\x00\x0f\x00\x00\x00\x02\xd5\xff\xff\xfdD\x00\x00\x05\xb6\xff\xff\xfec', 'select_rows': False, 'show_attribute_labels': True, 'show_distributions': True, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
+		<properties node_id="4" format="pickle">gASVrwEAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZl
+ZFdpZGdldEdlb21ldHJ5lENCAdnQywADAAAAAAOO///6vQAAB8L///zpAAADjv//+t0AAAfC///8
+6QAAAAEAAAAADwAAAAOO///63QAAB8L///zplIwRc2VsX2FnZ19mdW5jdGlvbnOUj5QoSwOQjAlz
+ZWxlY3Rpb26Uj5SMC19fdmVyc2lvbl9flEsCjBBjb250ZXh0X3NldHRpbmdzlF2UjBVvcmFuZ2V3
+aWRnZXQuc2V0dGluZ3OUjAdDb250ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojAtjb2xfZmVhdHVy
+ZZSMCeyXsOuPhOuzhJRLZYaUjAtyb3dfZmVhdHVyZZSMBuuPhOyLnJRLZYaUjAt2YWxfZmVhdHVy
+ZZSMDO2PreyXvOydvOyImJRLZoaUaAlLAnWMCmF0dHJpYnV0ZXOUfZQojAnsl7Drj4Trs4SUSwGM
+BuuPhOyLnJRLAYwM7Y+t7Je87J287IiYlEsCdYwFbWV0YXOUfZR1YmF1Lg==
+</properties>
+		<properties node_id="5" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': True, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x01\xc0\xff\xff\xfe|\x00\x00\x05\xfc\xff\xff\xff\xbb\x00\x00\x01\xc0\xff\xff\xfe\x9c\x00\x00\x05\xfc\xff\xff\xff\xbb\x00\x00\x00\x01\x00\x00\x00\x00\x0f\x00\x00\x00\x01\xc0\xff\xff\xfe\x9c\x00\x00\x05\xfc\xff\xff\xff\xbb', 'select_rows': False, 'show_attribute_labels': True, 'show_distributions': True, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
+		<properties node_id="6" format="pickle">gASVmQEAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBBwdXJn
+ZV9hdHRyaWJ1dGVzlImMDXB1cmdlX2NsYXNzZXOUiYwTc2F2ZWRXaWRnZXRHZW9tZXRyeZRDQgHZ
+0MsAAwAA///9+P///I8AAATf///9nf///fj///yvAAAE3////Z0AAAABAAAAAA8A///9+P///K8A
+AATf///9nZSMEHVwZGF0ZV9vbl9jaGFuZ2WUiIwLX192ZXJzaW9uX1+USwKMEGNvbnRleHRfc2V0
+dGluZ3OUXZSMFW9yYW5nZXdpZGdldC5zZXR0aW5nc5SMB0NvbnRleHSUk5QpgZR9lCiMBnZhbHVl
+c5R9lCiMCmNvbmRpdGlvbnOUXZQojAbrj4Tsi5yUSwFLAV2UjBTsoITqta3snbztj4nqt6Ao7J28
+KZRhdJRhaAhLAnWMCmF0dHJpYnV0ZXOUfZQojAnsl7Drj4Trs4SUSwFoFEsBjAztj63sl7zsnbzs
+iJiUSwJ1jAVtZXRhc5R9lHViYXUu
+</properties>
+		<properties node_id="7" format="pickle">gASVkQEAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZl
+ZFdpZGdldEdlb21ldHJ5lENCAdnQywADAAAAAAFL///88gAABX7///8eAAABS////RIAAAV+////
+HgAAAAEAAAAADwAAAAFL///9EgAABX7///8elIwRc2VsX2FnZ19mdW5jdGlvbnOUj5QoSwKQjAlz
+ZWxlY3Rpb26Uj5SMC19fdmVyc2lvbl9flEsCjBBjb250ZXh0X3NldHRpbmdzlF2UjBVvcmFuZ2V3
+aWRnZXQuc2V0dGluZ3OUjAdDb250ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojAtjb2xfZmVhdHVy
+ZZSMCeyXsOuPhOuzhJRLZYaUjAtyb3dfZmVhdHVyZZSMBuuPhOyLnJRLZYaUjAt2YWxfZmVhdHVy
+ZZSMDO2PreyXvOydvOyImJRLZoaUaAlLAnWMCmF0dHJpYnV0ZXOUfZQoaBRLAWgXSwFoGksCdYwF
+bWV0YXOUfZR1YmF1Lg==
+</properties>
+		<properties node_id="8" format="pickle">gASVRQIAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZl
+ZFdpZGdldEdlb21ldHJ5lENCAdnQywADAAAAAADX///6vQAAA4z///zpAAAA1///+t0AAAOM///8
+6QAAAAEAAAAADwAAAADX///63QAAA4z///zplIwJc2VsZWN0aW9ulF2UjApzaG93X2Vycm9ylImM
+CXNob3dfbWVhbpSIjA1zaG93X3Byb2ZpbGVzlIiMCnNob3dfcmFuZ2WUiYwPdmlzdWFsX3NldHRp
+bmdzlH2UjAtfX3ZlcnNpb25fX5RLAYwQY29udGV4dF9zZXR0aW5nc5RdlCiMFW9yYW5nZXdpZGdl
+dC5zZXR0aW5nc5SMB0NvbnRleHSUk5QpgZR9lCiMBnZhbHVlc5R9lCiMCWdyb3VwX3ZhcpSMBuuP
+hOyLnJRLZYaUaA1LAXWMCmF0dHJpYnV0ZXOUfZQojAbrj4Tsi5yUSwGMCUFnZ3JlZ2F0ZZRLAYwE
+MjAwN5RLAowEMjAwOJRLAowEMjAwOZRLAowEMjAxMJRLAowEMjAxMZRLAowEMjAxMpRLAowEMjAx
+M5RLAowEMjAxNJRLAowEMjAxNZRLAowEMjAxNpRLAnWMBW1ldGFzlH2UdWJoEimBlH2UKGgVfZQo
+jAlncm91cF92YXKUaBxLZYaUaA1LAXVoGn2UKGgcSwGMCeyXsOuPhOuzhJRLAYwS7Y+t7Je87J28
+7IiYIChzdW0plEsCdWgofZR1YmV1Lg==
+</properties>
+		<properties node_id="9" format="pickle">gASV4wEAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZl
+ZFdpZGdldEdlb21ldHJ5lENCAdnQywADAAAAAACZ///7ZQAABQT///5IAAAAmf//+4UAAAUE///+
+SAAAAAEAAAAADwAAAACZ///7hQAABQT///5IlIwJc2VsZWN0aW9ulE6MCnNob3dfZXJyb3KUiYwJ
+c2hvd19tZWFulImMDXNob3dfcHJvZmlsZXOUiIwKc2hvd19yYW5nZZSIjA92aXN1YWxfc2V0dGlu
+Z3OUfZSMC19fdmVyc2lvbl9flEsBjBBjb250ZXh0X3NldHRpbmdzlF2UjBVvcmFuZ2V3aWRnZXQu
+c2V0dGluZ3OUjAdDb250ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojAlncm91cF92YXKUjAbrj4Ts
+i5yUS2WGlGgMSwF1jAphdHRyaWJ1dGVzlH2UKGgXSwGMCUFnZ3JlZ2F0ZZRLAYwEMjAwN5RLAowE
+MjAwOJRLAowEMjAwOZRLAowEMjAxMJRLAowEMjAxMZRLAowEMjAxMpRLAowEMjAxM5RLAowEMjAx
+NJRLAowEMjAxNZRLAowEMjAxNpRLAnWMBW1ldGFzlH2UdWJhdS4=
+</properties>
+	</node_properties>
+	<session_state>
+		<window_groups />
+	</session_state>
+</scheme>
